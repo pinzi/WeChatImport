@@ -1,0 +1,9 @@
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/CHANGELOG.md
+!/src/
+/src/*
+!/src/*.cs
+!/src/*.csproj
